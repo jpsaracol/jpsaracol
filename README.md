@@ -1,16 +1,28 @@
-## Hi there 👋
+## *Olá, me chamo João Pedro Saraçol!*
 
-<!--
-**jpsaracol/jpsaracol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- <img src="https://github.com/user-attachments/assets/8b211668-6fac-4b23-9dc1-85121be62a6e" width="16" /> Estudante de Engenharia de Automação na Universidade Federal do Rio Grande (FURG)
+- ⚙️ Interessado em automação, robótica, sistemas embarcados e ciência de dados
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### *Ferramentas e tecnologias que utilizo ou estou estudando*
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,arduino,git,github,linux,vscode" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" />
+</p>
+
+---
+
+<div align="center">
+
+Entre em contato!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jo%C3%A3o-pedro-costa-sara%C3%A7ol-03906a236)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaopedrosaracol@gmail.com)
+
+</div>
