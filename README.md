@@ -2,8 +2,6 @@
 
 - <img src="https://github.com/user-attachments/assets/8b211668-6fac-4b23-9dc1-85121be62a6e" width="16" /> Estudante de Engenharia de Automação na Universidade Federal do Rio Grande (FURG)
 - ⚙️ Interessado em visão computacional, robótica, automação e ciência de dados
-- 🤖 Programador voluntário na FBOT, equipe de robótica da FURG
-- 👁️ Projeto de visão computacional: [contador de dedos e expressões](https://github.com/jpsaracol/contador-dedos), com Python, OpenCV e MediaPipe
 
 ---
 
